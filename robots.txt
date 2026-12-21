@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laurahaynesmhha.github.io/FamilyCaregivingHub/sitemap.xml

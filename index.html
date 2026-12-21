@@ -3,9 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Family Caregiver Hub</title>
+<title>Family Caregiver Hub: Help for Michigan Family Caregivers</title>
 <meta name="description" content="Plain-language help for Michigan families caring for someone at home: choosing care, paying for it, planning ahead, and caregiver support. A program of the Michigan Foundation for Home Care.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://laurahaynesmhha.github.io/FamilyCaregivingHub/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Family Caregiver Hub">
+<meta property="og:title" content="Family Caregiver Hub: Help for Michigan Family Caregivers">
+<meta property="og:description" content="Plain-language help for Michigan families caring for someone at home: choosing care, paying for it, planning ahead, and caregiver support. A program of the Michigan Foundation for Home Care.">
+<meta property="og:url" content="https://laurahaynesmhha.github.io/FamilyCaregivingHub/">
+<meta property="og:image" content="https://laurahaynesmhha.github.io/FamilyCaregivingHub/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Family Caregiver Hub: Caring for someone at home? You don’t have to figure it out alone.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2F6A68">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://laurahaynesmhha.github.io/FamilyCaregivingHub/#org", "name": "Michigan Foundation for Home Care"}, {"@type": "WebSite", "@id": "https://laurahaynesmhha.github.io/FamilyCaregivingHub/#site", "url": "https://laurahaynesmhha.github.io/FamilyCaregivingHub/", "name": "Family Caregiver Hub", "description": "Plain-language help for Michigan families caring for someone at home: choosing care, paying for it, planning ahead, and caregiver support. A program of the Michigan Foundation for Home Care.", "inLanguage": "en-US", "publisher": {"@id": "https://laurahaynesmhha.github.io/FamilyCaregivingHub/#org"}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
@@ -1044,7 +1058,7 @@ function show(name, focus){
   window.__toolActive = name === "start";
   window.scrollTo({top:0});
   const titles = {home:"Family Caregiver Hub", start:"Where do I start?", find:"Find a provider", articles:"Articles", read:(window.__articleTitle || "Article"), care:"Types of care", paying:"Paying for care", planning:"Planning ahead", support:"Caregiver support", guides:"Guides and tools", agencies:"MHHA Member Toolkit", about:"About", give:"Donate"};
-  document.title = titles[name] + " | Family Caregiver Hub";
+  document.title = name === "home" ? "Family Caregiver Hub: Help for Michigan Family Caregivers" : titles[name] + " | Family Caregiver Hub";
   if(focus){
     const t = document.querySelector(`#view-${name} [data-vfocus], #view-${name} [data-focus]`);
     if(t) t.focus({preventScroll:true});
