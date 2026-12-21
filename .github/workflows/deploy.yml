@@ -20,6 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Warns (without stopping the deploy) if an article changed in index.html
+      # but its page in articles/ was not updated.
+      - name: Check article pages
+        run: python3 tools/build_article_pages.py --check || echo "::warning title=Article pages out of date::An article in index.html changed but its page in articles/ did not. Run python3 tools/build_article_pages.py (or ask Claude to) and commit the result."
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

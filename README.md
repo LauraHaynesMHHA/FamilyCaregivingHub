@@ -42,6 +42,16 @@ All of these are in `index.html`. You can edit it right on GitHub (open the file
 2. To replace a guide, upload a file with the same name and it will overwrite the old one.
 3. To add a new guide, add an entry to `DOCS` and a matching line to `PDF` in `index.html`.
 
+### Article pages (for search engines)
+
+Each article also has its own page in `articles/`, so search engines can find it, and `sitemap.xml` lists every page and PDF. These files are made from the `ARTICLES` list in `index.html`, so don't edit them by hand. After you add, edit, or remove an article, run this from the top of the repository and commit the results:
+
+```
+python3 tools/build_article_pages.py
+```
+
+If you forget, the deploy still works, but GitHub shows an "Article pages out of date" warning on the run in the **Actions** tab.
+
 ## Before going public
 
 - The **For agencies** section is visible to anyone. GitHub Pages can't password-protect a page, so move the member toolkit behind the MHHA member login before launch.
